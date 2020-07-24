@@ -1,3 +1,5 @@
+### Per site false positive strings
+
 You can use `false_positive_strings` key in the **`wp_sites` config file value** to ignore some warnings or alerts on a per site basis.
 False positives messages will still be processed as infos with `[False positive]` prefix.
 
