@@ -1,3 +1,17 @@
+#### Daemon settings
+- Daemon mode: loops forever. 
+If missing, default to No
+```ini
+daemon=No
+```
+Overwrite with arguments: `--daemon`
+- Sleep time between two scans.  
+If missing, default to `0s`
+```ini
+daemon_loop_sleep=12h
+```
+Overwrite with argument: `--loop Time string`
+
 #### Setup continuous scanning linux service
 
 Configure :
