@@ -36,8 +36,8 @@ api_limit_wait=No
 ```
 Overwrite with arguments: `--wait`
 
-#### Follow redirection when WPScan failed and propose to use `--ignore-main-redirect`.  
-If missing, default to `No` 
+#### Follow redirection
+When WPScan fails and propose to use `--ignore-main-redirect`. Default to `No` 
 ```ini
 follow_redirect=Yes
 ```
