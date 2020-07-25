@@ -34,3 +34,17 @@ Default behaviour will consider the API limit as a WPScan failure and continue t
 api_limit_wait=No
 ```
 Overwrite with arguments: `--wait`
+
+- Follow redirection when WPScan failed and propose to use `--ignore-main-redirect`.  
+If missing, default to `No` 
+```ini
+follow_redirect=Yes
+```
+Overwrite with arguments: `--follow`
+
+Prescan sites without API token, then use API token only on site with outdated pugin version or WordPress version only to save API calls
+
+```ini
+prescan_without_api_token=Yes
+```
+Overwrite with argument `--prescan`
