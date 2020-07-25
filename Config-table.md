@@ -1,0 +1,36 @@
+### Configuration options
+
+Option | Accepted values in config file | CLI argument | Accepted values in CLI argument | Default value
+--- | --- | --- | --- | ---
+`wpscan_path` | Strings | NA | NA | Assume `wpscan` is in your `PATH` 
+`wpscan_args` | Json string | `--wpargs "WPScan arguments"` | String | `--random-user-agent --format json`
+`wp_sites` | Json string (Fully configurable) | `--url URL [URL...]`| Strings | None
+Loag `wp_sites` URLs from file | NA | `--urls Path` | String | None
+`false_positive_strings` | Json string | `--fpstr String [String...]` | Strings | None
+`send_email_report` | Boolean Yes/No | `--send` | No value | No
+`email_to` | Json string | `--email_to Email [Email ...]`| Strings | No one
+`email_errors_to` | Json string | NA | NA | Same as `email_to` 
+`send_infos` | Boolean Yes/No | `--infos` | No value | No
+`send_warnings` | Boolean Yes/No | NA | NA | Yes
+`send_errors` | Boolean Yes/No | `--errors` | No value | No
+`attach_wpscan_output` | Boolean Yes/No | `--attach` | No value | No
+`resend_emails_after` | String | `--resend String` | String | `0s`
+`api_limit_wait` | Boolean Yes/No | `--wait` | No value | No
+`daemon` | Boolean Yes/No | `--daemon` | No value | No
+`daemon_loop_sleep` | String | `--loop` | String | `0s`
+`log_file` | String | `--log Path` | String | None
+`quiet` | Boolean Yes/No | `--quiet` | No value | No
+`verbose` | Boolean Yes/No | `--verbose` | No value | No
+`wpscan_output_folder` | String | `--wpout Path` | String | None
+`wp_reports` | String | `--reports Path` | String | `~/.wpwatcher/wp_reports.json`
+`fail_fast` | Boolean Yes/No | `--ff` | No value | No
+`asynch_workers` | Int | `--workers Number` | Int | 1
+`follow_redirect` | Boolean Yes/No | `--follow` | No value | No
+`prescan_without_api_token` | Boolean Yes/No | `--prescan` | No value | No
+`scan_timeout` | String| NA | NA | `15m`  
+`from_email` | String | NA | NA | None
+`smtp_server` | String | NA | NA | None
+`smtp_ssl` | Boolean Yes/No | NA | NA | No
+`smtp_auth` | String | NA | NA | None
+`smtp_user` | String | NA | NA | None
+`smtp_pass` | String | NA | NA | None
