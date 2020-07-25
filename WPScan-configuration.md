@@ -50,3 +50,8 @@ Then use API token only on site with outdated plugin version or WordPress versio
 prescan_without_api_token=Yes
 ```
 Overwrite with argument `--prescan`
+
+Scan timeout. Default to `15m`
+```ini
+scan_timeout=30m
+```
