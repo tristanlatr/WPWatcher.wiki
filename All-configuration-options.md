@@ -1,5 +1,3 @@
-### Configuration options
-
 Option | Accepted values in config file | CLI argument | Accepted values in CLI argument | Default value
 --- | --- | --- | --- | ---
 `wpscan_path` | Strings | NA | NA | Assume `wpscan` is in your `PATH` 
