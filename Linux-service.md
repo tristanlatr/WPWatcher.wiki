@@ -1,10 +1,10 @@
 #### Daemon settings
-- Daemon mode: loops forever. 
-If missing, default to No
+- Daemon mode: loops forever. Default to No.  
+It's recommended to use `--daemon` argument and not the config file value, otherwise `wpwatcher` will start by default in daemon mode.  
 ```ini
 daemon=No
 ```
-Overwrite with arguments: `--daemon`
+
 - Sleep time between two scans.  
 If missing, default to `0s`
 ```ini
@@ -18,9 +18,6 @@ Configure :
 - `daemon_loop_sleep`: i.e. `12h` 
 - `resend_emails_after` i.e.`5d` and 
 - `api_limit_wait=Yes`. 
-
-It's recommended to use `--daemon` argument and not the config file value, otherwise `wpwatcher` will start by default in daemon mode.  
-Launch WPWatcher in daemon mode:
 
     wpwatcher --daemon [--urls ./my_sites.txt] ...
 
