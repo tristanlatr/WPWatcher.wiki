@@ -27,6 +27,7 @@ wpscan_args=[   "--format", "json",
                 "--enumerate", "t,p,tt,cb,dbe,u,m"]
 ```
 Overwrite with `--wpargs "WPScan arguments"`. If you run into option parsing error, start the arguments string with a space or use equals sign `--wpargs="[...]"` to avoid [argparse bug](https://stackoverflow.com/questions/16174992/cant-get-argparse-to-read-quoted-string-with-dashes-in-it?noredirect=1&lq=1).
+
 #### Sleep when API limit reached
 Wait 24h when API limit has been reached.  
 Default behaviour will consider the API limit as a WPScan failure and continue the scans (if not fail_fast) leading into making lot's of failed commands
@@ -35,14 +36,15 @@ api_limit_wait=No
 ```
 Overwrite with arguments: `--wait`
 
-- Follow redirection when WPScan failed and propose to use `--ignore-main-redirect`.  
+#### Follow redirection when WPScan failed and propose to use `--ignore-main-redirect`.  
 If missing, default to `No` 
 ```ini
 follow_redirect=Yes
 ```
 Overwrite with arguments: `--follow`
 
-Prescan sites without API token, then use API token only on site with outdated pugin version or WordPress version only to save API calls
+#### Prescan sites without API token.
+Then use API token only on site with outdated plugin version or WordPress version only to save API calls. Not really recommended to use, you could miss some unpatched vulnerabilities.
 
 ```ini
 prescan_without_api_token=Yes
