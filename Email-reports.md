@@ -2,82 +2,70 @@ WPWatcher **must read a configuration file to send mail reports**.
 
 ## Mail server settings
 
-- Send email reports as
+
 ```ini
+# Configuration file: mail server settings
+
+# Send email reports as
 from_email=WordPressWatcher@inc.com
-```
-- Mail server and port
-```ini
+# Mail server and port
 smtp_server=mailserver.inc.com:587
-```
-- Use authentication, default to No
-```ini
+# Use authentication, default to No
 smtp_auth=Yes
-```
-- Auth username
-```ini
+# Auth username
 smtp_user=office@inc.com
-```
-- Auth password
-```ini
+# Auth password
 smtp_pass=p@assw0rd
-```
-- Use SSL, default to No
-```ini
+# Use SSL, default to No
 smtp_ssl=Yes
 ```
 
 If you use Gmail, make sure you set up gmail to work with "less secure apps" [here](https://myaccount.google.com/lesssecureapps?pli=1).  
 
-## Reports settings
+## Notification settings
 
-Setup mail server settings and turn on `send_email_report` in the config file or use `--send` if you want to receive reports.
+**Setup mail server settings and turn on `send_email_report` in the config file or use `--send` if you want to receive email alerts.**
 
-- Whether to send emails for alerting of the WPScan result (ALERT or other).  
-If missing, default to No
 ```ini
+# Configuration file: notification settings
+
+# Send emails for alerting of the WPScan result (ALERT or other). Default to No. 
+# Overwrite with arguments: `--send`
 send_email_report=No
-```
-Overwrite with arguments: `--send`
-- Whether to report warnings and track the warnings fixes.
-Will send WARNING notifications and will include warnings in ALERT reports.  
-If missing, default to Yes
-```ini
+# Send WARNING notifications and will include warnings in ALERT reports.
+# Default to Yes, cannot be overwritten by CLI arguments.
 send_warnings=Yes
-```
-- Wheter to include Informations in the reports. Send INFO notifications if no warnings or alerts are found.  
-If missing, default to No
-```ini
+# Send INFO notifications if no warnings or alerts are found. Default to No
+# Overwrite with arguments: `--infos`
 send_infos=No
-```
-Overwrite with arguments: `--infos`
-- Send ERROR notifications if wpscan failed.  
-If missing, default to No
-```ini
+# Send ERROR notifications if wpscan failed. Default to No
+# Overwrite with arguments: `--errors`
 send_errors=No
 ```
-Overwrite with arguments: `--errors`
-- Attach text output file with raw WPScan output when sending a report  
+
+## Reports recipients
+
+Recipients can be configured globally and on a per site basis
+
 ```ini
+# Configuration file: reports recipients
+# Attach text output file with raw WPScan output when sending a report. 
+# Useful with when using WPScan arguments "--format cli"
+# Overwrite with arguments: `--attach`
 attach_wpscan_output=No
-```
-Overwrite with arguments: `--attach`
-- Global email report recepients, will always receive email reports for all sites.  
-Must be a valid Json string
-```ini
+# Global email report recepients, will always receive email reports for all sites.  
+# Json string
+# Overwrite with arguments: `--email_to Email [Email...]`
 email_to=["securityalerts@domain.com"]
-```
-Overwrite with arguments: `--email_to Email [Email...]`
-- Minimum time inverval between sending two report with the same status.  Examples of valid strings: `8h`, `2d8h5m20s`, `2m4s`
-If missing, default to `0s`
-```ini
+# Minimum time inverval between sending two report with the same status.  Examples of valid strings: `8h`, `2d8h5m20s`, `2m4s`
+# If missing, default to `0s`
 resend_emails_after=3d
-```
+
 Overwrite with arguments: `--resend Time string`
 - Send any error email to those addresses and not to other recipients (`email_to` options).  
 Applicable only if `send_errors=Yes`.  
 Must be a valid Json string
-```ini
+
 email_errors_to=["admins@domain.com"]
 ```
 
