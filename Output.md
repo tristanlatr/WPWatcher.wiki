@@ -89,3 +89,24 @@ http://www.exemple2.com                WARNING  2020-04-28T19-30-47  None       
 INFO - Updated 2 reports in database: /Users/user/.wpwatcher/wp_reports.json
 INFO - Scans finished successfully.
 ```
+
+#### Json database summary
+
+Ask for a dump of the Status, Last scan, Last email, Issues count and Problematic component(s) of all your scanned sites.  
+Do not use on a json file currently used by a `wpwatcher` execution.  
+
+Load default database
+
+    wpwatcher --wprs
+
+Load specific file
+
+    wpwatcher --wprs ~/.wpwatcher/wp_reports.json
+
+<details><summary><b>See screenshot</b></summary>
+<p>
+
+![WPWatcher Report summary](https://raw.githubusercontent.com/tristanlatr/WPWatcher/master/screens/reports-summary-wprs.png "WPWatcher Reports summary")
+
+</p>
+</details>
