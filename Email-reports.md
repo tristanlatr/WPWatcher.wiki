@@ -2,6 +2,7 @@ WPWatcher **must read a configuration file to send mail reports**.
 
 ## Mail server settings
 
+Not configurable with CLI arguments
 
 ```ini
 # Configuration file: mail server settings
@@ -49,24 +50,27 @@ Recipients can be configured globally and on a per site basis
 
 ```ini
 # Configuration file: reports recipients
-# Attach text output file with raw WPScan output when sending a report. 
-# Useful with when using WPScan arguments "--format cli"
-# Overwrite with arguments: `--attach`
-attach_wpscan_output=No
+
 # Global email report recepients, will always receive email reports for all sites.  
 # Json string
 # Overwrite with arguments: `--email_to Email [Email...]`
 email_to=["securityalerts@domain.com"]
-# Minimum time inverval between sending two report with the same status.  Examples of valid strings: `8h`, `2d8h5m20s`, `2m4s`
-# If missing, default to `0s`
-resend_emails_after=3d
-
-Overwrite with arguments: `--resend Time string`
-- Send any error email to those addresses and not to other recipients (`email_to` options).  
-Applicable only if `send_errors=Yes`.  
-Must be a valid Json string
+# Send any error email to those addresses and not to other recipients (`email_to` options).  
+# Applicable only if `send_errors=Yes`.  
+# Json string
 
 email_errors_to=["admins@domain.com"]
+# Minimum time inverval between sending two report with the same status.  Examples of valid strings: `8h`, `2d8h5m20s`, `2m4s`
+# If missing, default to `0s`
+# Overwrite with arguments: `--resend Time string`
+resend_emails_after=3d
+
+# Attach text output file with raw WPScan output when sending a report. 
+# Useful with when using WPScan arguments "--format cli"
+# Overwrite with arguments: `--attach`
+attach_wpscan_output=No
+
+
 ```
 
 ## Reports statuses
