@@ -29,6 +29,6 @@ Loag `wp_sites` URLs from file | NA | `--urls Path` | String | None
 `from_email` | String | NA | NA | None
 `smtp_server` | String | NA | NA | None
 `smtp_ssl` | Boolean Yes/No | NA | NA | No
-`smtp_auth` | String | NA | NA | None
+`smtp_auth` | String | NA | NA | No
 `smtp_user` | String | NA | NA | None
 `smtp_pass` | String | NA | NA | None
