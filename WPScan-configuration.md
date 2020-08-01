@@ -24,7 +24,8 @@ wpscan_args=[   "--format", "json",
                 "--random-user-agent", 
                 "--disable-tls-checks",
                 "--detection-mode", "aggressive",
-                "--enumerate", "t,p,tt,cb,dbe,u,m"]
+                "--enumerate", "t,p,tt,cb,dbe,u,m",
+                "--api-token", "YOUR_API_TOKEN" ]
 ```
 Overwrite with `--wpargs "WPScan arguments"`. If you run into option parsing error, start the arguments string with a space or use equals sign `--wpargs="[...]"` to avoid [argparse bug](https://stackoverflow.com/questions/16174992/cant-get-argparse-to-read-quoted-string-with-dashes-in-it?noredirect=1&lq=1).
 
