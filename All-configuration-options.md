@@ -24,7 +24,6 @@ Loag `wp_sites` URLs from file | NA | `--urls Path` | String | None
 `fail_fast` | Boolean Yes/No | `--ff` | No value | No
 `asynch_workers` | Int | `--workers Number` | Int | 1
 `follow_redirect` | Boolean Yes/No | `--follow` | No value | No
-`prescan_without_api_token` | Boolean Yes/No | `--prescan` | No value | No
 `scan_timeout` | String| NA | NA | `15m`  
 `from_email` | String | NA | NA | None
 `smtp_server` | String | NA | NA | None
@@ -32,3 +31,4 @@ Loag `wp_sites` URLs from file | NA | `--urls Path` | String | None
 `smtp_auth` | String | NA | NA | No
 `smtp_user` | String | NA | NA | None
 `smtp_pass` | String | NA | NA | None
+`use_monospace_font` | Boolean | `--monospace` | No value | No
