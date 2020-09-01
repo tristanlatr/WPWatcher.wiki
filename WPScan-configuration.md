@@ -60,14 +60,6 @@ follow_redirect=Yes
 ```
 Overwrite with arguments: `--follow`
 
-### Prescan sites without API token.
-Then use API token only on site with outdated plugin version or WordPress version only to save API calls. Not really recommended to use, **you could miss some unpatched vulnerabilities**.
-
-```ini
-prescan_without_api_token=Yes
-```
-Overwrite with argument `--prescan`
-
 ### Scan timeout  
 Default to `15m`. You could have to increase scan timeout if you use enumerating features or password attack. 
 ```ini
