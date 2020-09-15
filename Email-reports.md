@@ -15,8 +15,6 @@ Email notification can have 5 status:
 
 Tip: set `--format cli` in  `wpscan_args` config option or arguments to parse complete WPScan output. Alerts, Warnings and Infos might differ whether you're using cli or json format.
 
-Exemples of email reports using [JSON format](https://github.com/tristanlatr/WPWatcher/blob/master/screens/wpwatcher-report-json-comlete.png), using [CLI format](https://github.com/tristanlatr/WPWatcher/blob/master/screens/wpwatcher-report-cli-complete.png)
-
 ## Mail server settings
 
 Not configurable with CLI arguments
