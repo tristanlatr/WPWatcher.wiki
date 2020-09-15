@@ -31,12 +31,12 @@ Additionally, WPWatcher leverage the RFC5424 `structured_data` field to pass the
 
 The following attributes should be parsed out of the box by the Syslog server:  
 - `site`: URL of the website
+- `status`: Report status: `ALERT`, `WARNING`, `INFO` or `ERROR`
 - `datetime`: Scan started date time
 - `alerts`: List of alerts
 - `warnings`: List of warnings
 - `infos`: List of infos
 - `fixed`: List of fixed items
 - `error`: Error string
-- `status`: Report status: `ALERT`, `WARNING`, `INFO` or `ERROR`
 - `last_email`: Last email sent date time
-- `summary`: Dictionary with a `table` element representing all components and statuses
+- `summary`: Dictionary with a `table` element representing all components like in emails
