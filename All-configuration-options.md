@@ -32,3 +32,7 @@ Loag `wp_sites` URLs from file | NA | `--urls Path` | String | None
 `smtp_user` | String | NA | NA | None
 `smtp_pass` | String | NA | NA | None
 `use_monospace_font` | Boolean | `--monospace` | No value | No
+`syslog_server` | String | NA | NA | None
+`syslog_port` | Int | NA | NA | 514
+`syslog_stream` | String | NA | NA | `SOCK_STREAM` (TCP)
+`syslog_kwargs` | Json String | NA | NA | `{"enterprise_id":42, "msg_as_utf8":true, "utc_timestamp":true}`
