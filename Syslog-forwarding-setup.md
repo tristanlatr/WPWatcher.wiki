@@ -18,7 +18,21 @@ syslog_stream=SOCK_STREAM
 syslog_kwargs={"enterprise_id":42, "msg_as_utf8":true, "utc_timestamp":true}
 ```
 
-Additionnal parameters can be passed during `Rfc5424SysLogHandler` initiation with the `syslog_kwargs` configuration options.  
+Additional parameters can be passed during `Rfc5424SysLogHandler` initiation with the `syslog_kwargs` configuration options.  
 See https://rfc5424-logging-handler.readthedocs.io/en/latest/basics.html#usage for more infos on init arguments.  
 
 One syslog message is sent per scanned website.  
+
+The syslog `message` field contains string formatted like: `WPScan result summary: alerts=2, warnings=6, infos=13, error=0`.  
+
+Additionally, WPWatcher leverage the RFC5424 `structured_data` field to pass the WPScan report results.  
+
+The following attributes should be parsed out of the box by the Syslog server:  
+- `alerts`
+- `warnings`
+- `infos`
+- `fixed`
+- `error`
+- `status`
+- `last_email`
+- `summary `
