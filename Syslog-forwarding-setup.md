@@ -23,7 +23,9 @@ See https://rfc5424-logging-handler.readthedocs.io/en/latest/basics.html#usage f
 
 One syslog message is sent per scanned website.  
 
-The syslog `message` field contains string formatted like: `WPScan result summary: alerts=2, warnings=6, infos=13, error=0`.  
+The syslog `message` field contains a string formatted like: 
+
+    WPScan result summary: alerts=2, warnings=6, infos=13, error=0
 
 Additionally, WPWatcher leverage the RFC5424 `structured_data` field to pass the WPScan report results.  
 
