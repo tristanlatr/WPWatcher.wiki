@@ -30,6 +30,7 @@ The syslog `message` field contains a string formatted like:
 Additionally, WPWatcher leverage the RFC5424 `structured_data` field to pass the WPScan report results.  
 
 The following attributes should be parsed out of the box by the Syslog server:  
+- `datetime`
 - `alerts`
 - `warnings`
 - `infos`
