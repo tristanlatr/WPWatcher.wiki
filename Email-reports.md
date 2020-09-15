@@ -7,7 +7,7 @@ Setup mail server settings and turn on `send_email_report` in the config file or
 One report is generated per site and the reports are sent individually when finished scanning a website.  
 Email notification can have 5 status: 
 
-**`ALERT`**: You have a vulnerable Wordpress, theme or plugin.
+**`ALERT`**: You have a vulnerable Wordpress, theme or plugin.  
 **`WARNING`**: You have an outdated Wordpress, theme or plugin. Not necessarily vulnerable but more risky.  
 **`INFO`**: WPScan did not find any issues with your site.   
 **`ERROR`**: WPScan failed.   
