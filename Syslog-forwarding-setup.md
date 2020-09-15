@@ -10,10 +10,16 @@ Configuration:
 
 ```ini
 # Syslog settings
+
+# Your syslog server
 syslog_server=syslogserver.ca
 syslog_port=514
-# Choose TCP or UDP: `SOCK_STREAM` to use TCP stream or `SOCK_DGRAM` to send UDP packets.  
+
+# TCP or UDP: 
+# `SOCK_STREAM` to use TCP stream 
+# `SOCK_DGRAM` to send UDP packets (not recommended)  
 syslog_stream=SOCK_STREAM 
+
 # Additionnal settings, must be valid JSON
 syslog_kwargs={"enterprise_id":42, "msg_as_utf8":true, "utc_timestamp":true}
 ```
