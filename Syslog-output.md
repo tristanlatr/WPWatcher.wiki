@@ -25,6 +25,11 @@ syslog_kwargs={"enterprise_id":42, "msg_as_utf8":true, "utc_timestamp":true}
 ```
 
 Additional parameters can be passed during `Rfc5424SysLogHandler` initiation with the `syslog_kwargs` configuration options.  
-See https://rfc5424-logging-handler.readthedocs.io/en/latest/basics.html#usage for more infos on init arguments.  
+See [the package docs](https://rfc5424-logging-handler.readthedocs.io/en/latest/basics.html#usage) for more infos on init arguments.  
 
 Multiple CEF syslog messages are sent per scanned website.  
+
+Syslog message exemple: 
+```
+<14>1 2020-09-17T14:07:20.624590+00:00 mtllvismappr03.mtl.cbc.ca WPWatcher 29016 - - CEF:0|Github|WPWatcher|2.4.0.dev1|3|WPScan WARNING - http://vividdatagroup.com|6|msg=Plugin: woocommerce\nThe version is out of date\nVersion: 4.2.2 (latest is 4.5.2) shost=vividdatagroup.com
+```
