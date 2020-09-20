@@ -2,7 +2,7 @@
 
 Syslog feature uses `Rfc5424SysLogHandler` from [rfc5424logging](https://github.com/jobec/rfc5424-logging-handler).
 
-Make sure the Python package `rfc5424-logging-handler` is installed.  
+Make sure the Python package `rfc5424-logging-handler` and `cefevent` is installed.  
 
 #### Configure
 
