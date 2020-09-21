@@ -1,8 +1,10 @@
 #### Install syslog library  
 
-Syslog feature uses `Rfc5424SysLogHandler` from [rfc5424logging](https://github.com/jobec/rfc5424-logging-handler).
-
-Make sure the Python package `rfc5424-logging-handler` and `cefevent` is installed.  
+```bash
+python3 -m pip install 'wpwatcher[syslog]'
+```
+*Installs WPWatcher with syslog output support*   
+Syslog feature uses  `rfc5424-logging-handler` and `cefevent`.  
 
 #### Configure
 
