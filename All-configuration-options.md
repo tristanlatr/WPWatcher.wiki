@@ -3,7 +3,7 @@ Option | Accepted values in config file | CLI argument | Accepted values in CLI 
 `wpscan_path` | Strings | NA | NA | Assume `wpscan` is in your `PATH` 
 `wpscan_args` | Json string | `--wpargs "WPScan arguments"` | String | `--random-user-agent --format json`
 `wp_sites` | Json string (Fully configurable) | `--url URL [URL...]`| Strings | None
-Loag `wp_sites` URLs from file | NA | `--urls Path` | String | None
+Load `wp_sites` URLs from file | NA | `--urls Path` | String | None
 `false_positive_strings` | Json string | `--fpstr String [String...]` | Strings | None
 `send_email_report` | Boolean Yes/No | `--send` | No value | No
 `email_to` | Json string | `--email_to Email [Email ...]`| Strings | No one
@@ -36,3 +36,4 @@ Loag `wp_sites` URLs from file | NA | `--urls Path` | String | None
 `syslog_port` | Int | NA | NA | 514
 `syslog_stream` | String | NA | NA | `SOCK_STREAM` (TCP)
 `syslog_kwargs` | Json String | NA | NA | `{"enterprise_id":42, "msg_as_utf8":true, "utc_timestamp":true}`
+Test syslog | Boolean | `--syslog_test` | No value | No
