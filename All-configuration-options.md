@@ -36,4 +36,6 @@ Load `wp_sites` URLs from file | NA | `--urls Path` | String | None
 `syslog_port` | Int | NA | NA | 514
 `syslog_stream` | String | NA | NA | `SOCK_STREAM` (TCP)
 `syslog_kwargs` | Json String | NA | NA | `{"enterprise_id":42, "msg_as_utf8":true, "utc_timestamp":true}`
-Test syslog | Boolean | `--syslog_test` | No value | No
+Test syslog | NA | `--syslog_test` | No value | No
+Bump database summary | NA | `--wprs` | File path or None | None
+Inspect a report in database | NA | `--show` | String | None
