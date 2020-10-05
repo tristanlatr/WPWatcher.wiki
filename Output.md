@@ -110,3 +110,9 @@ Load specific file
 
 </p>
 </details>
+
+#### Inspect a report in database
+
+    wpwatcher --show <site>
+
+
