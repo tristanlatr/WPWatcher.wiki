@@ -40,7 +40,7 @@ log_file=/home/user/.wpwatcher/wpwatcher.log
 ```
 Overwrite with argument: `--log File path`
 
-- Save WPScan results to files as they are scanned
+- Save WPScan output to files
 ```ini
 wpscan_output_folder=/home/user/Documents/WPScanResults/
 ```
