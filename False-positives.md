@@ -33,10 +33,15 @@ wp_sites=   [
 ```
 
 ### Global false positive strings
-False positives can also be applied globally. This is the `false_positive_strings` config file value.  
-There is not a very common use case for this, only just for testing with CLI argument. **It's recommended to use per site false positives**.   
-WPWatcher was historically working with global false positives only.  
+False positives can also be applied to all websites at once.
 
+**For security reasons, it is recommended to use per site false positives**.   
+
+(WPWatcher was historically working with global false positives only)
+
+Use cases: 
+- You want to ignore all "Potential Vulnerability" (i.e. don't worry about the vulnerabilities found when WPScan can't determine plugin version).
+- You want to ignore all "Upload directory has listing enabled" warnings or other hard-coded warnings
 
 Note: WPScan No WPVulnDB API Token given warning is automatically ignored.
 ```ini
