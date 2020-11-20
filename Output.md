@@ -4,7 +4,7 @@ Log file and stdout outputs are **easily grepable** with the following log level
   - `ERROR`:  WPScan failed, send report failed or other errors
   - `WARNING`: Only used for `WPScan WARNING`
   - `INFO`: Used for info output , `WPScan INFO` and `FIXED` issues
-  - `DEBUG`: Used for debug outup and raw WPScan output. 
+  - `DEBUG`: Used for debug output and raw WPScan output. 
 
 In addition to log messages, the readable report, and raw WPScan output can be printed with `--verbose`.
 
