@@ -1,4 +1,4 @@
-#### Raise exceptions with stack trace or exit when WPScan failed.  
+#### Exit if WPScan failed.  
 Default behaviour is to log error, continue scans and return non zero status code when all scans are over
 ```ini
 fail_fast=No
