@@ -12,7 +12,7 @@ Email notification can have 5 status:
 **`INFO`**: WPScan did not find any issues with your site.   
 **`ERROR`**: WPScan failed.   
 
-Tip: set `--format cli` in  `wpscan_args` config option or arguments to parse complete WPScan output. Alerts, Warnings and Infos might differ whether you're using cli or json format.
+Alerts, Warnings and Infos might differ whether you're using cli or json format.
 
 ## Mail server settings
 
